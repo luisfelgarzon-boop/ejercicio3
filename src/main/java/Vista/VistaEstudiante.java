@@ -63,5 +63,6 @@ public class VistaEstudiante {
         System.out.println("Nombre: " + nombre);
         System.out.println("Definitiva: " + definitiva);
         System.out.println("Estado: " + estado);
+        System.out.println("este es mi cuarto cambio");
     }
 }
